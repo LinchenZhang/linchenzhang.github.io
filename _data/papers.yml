@@ -39,7 +39,7 @@ sections:
           - UC San Diego TBE Seminar
           - UC San Diego TBE Workshop
         conferences:
-          - China International Conference in Economics (CICE) 2026 (scheduled)
+          - China International Conference in Economics (CICE) 2026
 
   - id: working-papers
     title: Working Papers
@@ -47,6 +47,7 @@ sections:
       - title: Coarse Revenue Guarantee in First Price Auction and Beyond
         url: /files/CRG%20in%20FPA_Linchen_Zhang.pdf
         version: October 2026
+        status: Under review, Journal of Economic Theory
         abstract: >-
           I study the coarse revenue guarantee (CRG) of the single-unit first-price auction with common values. The
           CRG is the minimum expected revenue over all information structures and all Bayes coarse correlated
@@ -74,6 +75,7 @@ sections:
           - name: Songzi Du
             url: https://econweb.ucsd.edu/~sodu/
         version: May 2026
+        status: Revise and resubmit, Econometrica
         abstract: >-
           A homogeneous good is for sale to a large number of buyers with multi-unit demand. There are
           both common and idiosyncratic components to preferences. Trade occurs via a market order
