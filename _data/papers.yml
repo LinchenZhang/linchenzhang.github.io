@@ -6,6 +6,7 @@
 #   coauthors              : list of {name, url}
 #   version                : shown as "This version: ..."
 #   status                 : short note, e.g. "Draft coming soon"
+#   badge                  : prominent pill under the title, e.g. journal status
 #   abstract               : text; inline math with $...$ is rendered by MathJax
 #   seminars               : seminars/workshops you presented at (full institution names)
 #   conferences            : conferences you presented at
@@ -44,29 +45,6 @@ sections:
   - id: working-papers
     title: Working Papers
     papers:
-      - title: Coarse Revenue Guarantee in First Price Auction and Beyond
-        url: /files/CRG%20in%20FPA_Linchen_Zhang.pdf
-        version: October 2026
-        status: Under review, Journal of Economic Theory
-        abstract: >-
-          I study the coarse revenue guarantee (CRG) of the single-unit first-price auction with common values. The
-          CRG is the minimum expected revenue over all information structures and all Bayes coarse correlated
-          equilibria (BCCE), the equilibrium notion to which no-regret learning leads. Identical play, in which all
-          bidders submit the same bid, attains the worst-case revenue, and this reduction yields a closed-form
-          characterization. The coarse guarantee is positive and increases with the number of bidders $N$. It lies
-          strictly below the revenue guarantee of Bergemann, Brooks and Morris (2017) at every finite $N$, and the gap
-          between the two closes at rate $\log N/N$. I extend the analysis to reserve prices, symmetric and asymmetric
-          priors, other standard auctions, and an unknown value distribution.
-        seminars:
-          - UC San Diego TBE Workshop
-        conferences:
-          - GAIMSS 2024 (flash talk and poster)
-          - ACM EC 2024 (poster)
-          - Stony Brook Game Theory Conference 2024
-          - Caltech Student Theory Conference 2025
-          - Southwest Economics Theory Conference 2026
-          - Econometric Society Asian-China Meeting 2026
-
       - title: Market Order Mechanisms
         url: /files/bdz_market.pdf
         coauthors:
@@ -75,7 +53,7 @@ sections:
           - name: Songzi Du
             url: https://econweb.ucsd.edu/~sodu/
         version: May 2026
-        status: Revise and resubmit, Econometrica
+        badge: Revise and Resubmit, Econometrica
         abstract: >-
           A homogeneous good is for sale to a large number of buyers with multi-unit demand. There are
           both common and idiosyncratic components to preferences. Trade occurs via a market order
@@ -107,6 +85,29 @@ sections:
           - Triangle Micro Conference 2024
           - NBER Decentralization Conference 2026
           - Tokyo Conference on Market Design 2026
+
+      - title: Coarse Revenue Guarantee in First Price Auction and Beyond
+        url: /files/CRG%20in%20FPA_Linchen_Zhang.pdf
+        version: October 2026
+        badge: Under Review, Journal of Economic Theory
+        abstract: >-
+          I study the coarse revenue guarantee (CRG) of the single-unit first-price auction with common values. The
+          CRG is the minimum expected revenue over all information structures and all Bayes coarse correlated
+          equilibria (BCCE), the equilibrium notion to which no-regret learning leads. Identical play, in which all
+          bidders submit the same bid, attains the worst-case revenue, and this reduction yields a closed-form
+          characterization. The coarse guarantee is positive and increases with the number of bidders $N$. It lies
+          strictly below the revenue guarantee of Bergemann, Brooks and Morris (2017) at every finite $N$, and the gap
+          between the two closes at rate $\log N/N$. I extend the analysis to reserve prices, symmetric and asymmetric
+          priors, other standard auctions, and an unknown value distribution.
+        seminars:
+          - UC San Diego TBE Workshop
+        conferences:
+          - GAIMSS 2024 (flash talk and poster)
+          - ACM EC 2024 (poster)
+          - Stony Brook Game Theory Conference 2024
+          - Caltech Student Theory Conference 2025
+          - Southwest Economics Theory Conference 2026
+          - Econometric Society Asian-China Meeting 2026
 
   - id: work-in-progress
     title: Work in Progress

@@ -40,6 +40,7 @@ layout: default
             <h3 class="paper__title">
               {% if p.url %}<a href="{% unless p.url contains '://' %}{{ base_path }}{% endunless %}{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
             </h3>
+            {% if p.badge %}<p class="paper__badge">{{ p.badge }}</p>{% endif %}
             {% if p.coauthors %}
               <p class="paper__authors">with {% for c in p.coauthors %}{% if forloop.last and forloop.length > 1 %} and {% elsif forloop.index > 1 %}, {% endif %}{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}{% endfor %}</p>
             {% endif %}
