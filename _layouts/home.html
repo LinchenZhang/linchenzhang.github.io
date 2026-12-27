@@ -50,9 +50,9 @@ layout: default
             {% assign has_talks = false %}{% if p.seminars or p.conferences or p.coauthor_seminars or p.coauthor_conferences %}{% assign has_talks = true %}{% endif %}
             {% if p.url or p.abstract or has_talks %}
               <div class="paper__actions">
-                {% if p.url %}<a class="btn-pill" href="{% unless p.url contains '://' %}{{ base_path }}{% endunless %}{{ p.url }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>{% endif %}
                 {% if p.abstract %}<button type="button" class="btn-pill btn-pill--toggle" aria-expanded="false" aria-controls="{{ pid }}-abstract">Abstract</button>{% endif %}
                 {% if has_talks %}<button type="button" class="btn-pill btn-pill--toggle" aria-expanded="false" aria-controls="{{ pid }}-talks">Presentations</button>{% endif %}
+                {% if p.url %}<a class="btn-pill" href="{% unless p.url contains '://' %}{{ base_path }}{% endunless %}{{ p.url }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>{% endif %}
               </div>
               {% if p.abstract %}
                 <div class="paper__panel" id="{{ pid }}-abstract" hidden>{{ p.abstract | markdownify }}</div>

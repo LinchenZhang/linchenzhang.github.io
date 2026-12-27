@@ -112,14 +112,6 @@ sections:
   - id: work-in-progress
     title: Work in Progress
     papers:
-      - title: Conditional Dominance and Rationalizability with Information-Based Continuation Reasoning
-        coauthors:
-          - name: Joel Watson
-            url: https://econweb.ucsd.edu/~jwatson/
-        status: Draft coming soon
-        conferences:
-          - UCLA Student Theory Conference 2026
-
       - title: Strategic Obliviousness
         coauthors:
           - name: Emanuel Vespa
@@ -138,3 +130,11 @@ sections:
           - University College London
           - University of Zurich
           - New York University
+
+      - title: Conditional Dominance and Rationalizability with Information-Based Continuation Reasoning
+        coauthors:
+          - name: Joel Watson
+            url: https://econweb.ucsd.edu/~jwatson/
+        status: Draft coming soon
+        conferences:
+          - UCLA Student Theory Conference 2026
